@@ -1,0 +1,295 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+.top-bar {
+  height: 40px;
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.top-bar p {
+  color: #ffffff;
+}
+.top-bar span {
+  font-weight: 700;
+}
+.navbar {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 30px;
+}
+.navbar .logo img {
+  width: 80px;
+  margin-right: 80px;
+}
+.navbar .links {
+  display: flex;
+  gap: 10px;
+}
+.navbar .links a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+.navbar .nav-icons a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+}
+.navbar .nav-icons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.banner {
+  height: 600px;
+  margin: 20px;
+  border-radius: 16px;
+  background-image: url(../images/banner.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 40px;
+}
+.banner button {
+  height: 50px;
+  width: 150px;
+  border: none;
+  background-color: white;
+  color: #000000;
+  border-radius: 50px;
+  font-weight: 600;
+}
+.banner h1 {
+  font-size: 50px;
+}
+.new-collection {
+  height: max-content;
+  margin-top: 100px;
+}
+.new-collection h1 {
+  text-align: center;
+  font-size: 60px;
+  text-transform: uppercase;
+}
+.new-collection p {
+  text-align: center;
+}
+
+.new-collection .cards-container .card {
+  height: max-content;
+  width: 30%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  border-radius: 16px;
+}
+.new-collection .cards-container .card .card-image {
+  height: 500px;
+  background-color: red;
+  border-radius: 16px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.new-collection .cards-container .card p {
+  text-align: left;
+}
+.new-collection .cards-container .card h2 {
+  font-size: 28px;
+}
+.new-collection .cards-container .card h3 {
+  font-size: 28px;
+}
+.cards-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.new-collection .cards-container .card1 .card-image {
+  background-image: url(../images/shirt1.jpg);
+}
+.new-collection .cards-container .card2 .card-image {
+  background-image: url(../images/shirt2.jpg);
+}
+.new-collection .cards-container .card3 .card-image {
+  background-image: url(../images/shirt3.jpg);
+}
+.new-collection .cards-container .card4 .card-image {
+  background-image: url(../images/shirt1.jpg);
+}
+.new-collection .cards-container .card5 .card-image {
+  background-image: url(../images/shirt2.jpg);
+}
+.new-collection .cards-container .card6 .card-image {
+  background-image: url(../images/shirt3.jpg);
+}
+
+.wear-to-wedding-banner {
+  height: 600px;
+  background-color: red;
+  margin: 60px;
+  border-radius: 16px;
+  background-image: url(../images/weartowedding.webp);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.wear-to-wedding-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.wear-to-wedding-content h1 {
+  font-size: 50px;
+}
+.wear-to-wedding-content p {
+  color: rgba(128, 128, 128, 0.721);
+}
+.wear-to-wedding-content button {
+  padding: 20px 40px;
+  border-radius: 50px;
+  border: none;
+  background-color: black;
+  color: white;
+  font-size: 15px;
+}
+.categories {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 40px;
+  margin-top: 80px;
+}
+.categories .card {
+  height: 500px;
+  width: 25%;
+  background-color: yellow;
+  border-radius: 20px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 10px;
+}
+.categories .card h1{
+  font-size: 50px;
+}
+.categories .card button{
+  padding: 15px 50px;
+  border-radius: 50px;
+  border: none;
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  font-size: 15px;
+}
+.categories .card1{
+  background-image: url(../images/shirt1.jpg);
+}
+.categories .card2{
+  background-image: url(../images/shirt2.jpg);
+}
+.categories .card3{
+  background-image: url(../images/shirt3.jpg);
+}
+
+footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 40px;
+}
+
+footer .news-letter{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  width: 60%;
+}
+footer .news-letter img{
+  width: 200px;
+}
+footer .news-letter p{
+  color: gray;
+}
+footer .news-letter input{
+  height: 50px;
+  width: 300px;
+  border-radius: 50px;
+  padding: 0px 20px;
+  border: 1px solid gray;
+}
+footer .news-letter button{
+  height: 50px;
+  width: 140px;
+  border-radius: 50px;
+  background-color: black;
+  color: white;
+  border: none;
+}
+.footer-links-container{
+  display: flex;
+  gap: 150px;
+}
+.footer-links-container .footer-links{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.footer-links-container .footer-links p{
+  font-weight: 800;
+}
+.footer-links-container .footer-links ul{
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-links-container .footer-links ul li a{
+  text-decoration: none;
+  color: black;
+}
+
+.bottom-bar{
+  height: 60px;
+  background-color: black;
+  color: white;
+  padding: 0px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.bottom-bar .terms{
+  display: flex;
+  gap: 20px;
+}
+.bottom-bar .terms a{
+  color: white;
+  text-decoration: none;
+}
